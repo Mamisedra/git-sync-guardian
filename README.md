@@ -1,6 +1,6 @@
 # Git Sync Guardian
 
-MCP Server that watches `main` for new commits and intelligently syncs your working branch — powered by local AI (Ollama).
+MCP Server that watches `main` for new commits and keeps your working branch in sync — powered by local AI (Ollama).
 
 ## What it does
 
