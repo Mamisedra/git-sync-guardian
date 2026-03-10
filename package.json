@@ -1,0 +1,24 @@
+{
+  "name": "git-sync-guardian",
+  "version": "1.0.0",
+  "description": "MCP Server - Git branch sync guardian with Ollama intelligence",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "dev": "npx tsx src/index.ts"
+  },
+  "keywords": ["mcp", "git", "sync", "ollama", "claude-code", "ai"],
+  "author": "Redsmite Tech <contact@redsmite.com>",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.5",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
