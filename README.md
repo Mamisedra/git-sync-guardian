@@ -21,27 +21,37 @@ When you're working on a feature branch, `main` keeps moving. Git Sync Guardian:
 
 ## Installation
 
-```bash
-# Clone
-git clone https://github.com/redsmite-tech/git-sync-guardian.git
-cd git-sync-guardian
+### Automatic (recommended)
 
-# Install & build
+```bash
+curl -fsSL https://raw.githubusercontent.com/Mamisedra/git-sync-guardian/main/install.sh | bash
+```
+
+This will clone to `~/.git-sync-guardian`, build, and register the MCP server in Claude Code automatically.
+
+To install in a custom directory:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Mamisedra/git-sync-guardian/main/install.sh | bash -s -- /path/to/install
+```
+
+### Manual
+
+```bash
+git clone https://github.com/Mamisedra/git-sync-guardian.git
+cd git-sync-guardian
 npm install
 npm run build
 ```
 
-### Register as MCP server
-
-Add to your `~/.claude.json`:
+Then add to your `~/.claude.json`:
 
 ```json
 {
   "mcpServers": {
     "git-sync-guardian": {
       "command": "node",
-      "args": ["/path/to/git-sync-guardian/dist/index.js"],
-      "env": {}
+      "args": ["/absolute/path/to/git-sync-guardian/dist/index.js"]
     }
   }
 }
