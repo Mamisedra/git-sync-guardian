@@ -9,7 +9,7 @@
     "dev": "npx tsx src/index.ts"
   },
   "keywords": ["mcp", "git", "sync", "ollama", "claude-code", "ai"],
-  "author": "Redsmite Tech <contact@redsmite.com>",
+  "author": "blaide",
   "license": "MIT",
   "type": "module",
   "dependencies": {
